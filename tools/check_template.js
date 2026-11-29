@@ -86,7 +86,7 @@
     }
 
     var type = LABEL[rule.entry_rule] || [String(rule.entry_rule).replace(/_/g, ' '), 'pill-online'];
-    var days = rule.max_stay_per_entry || rule.visa_free_duration || rule.voa_duration || 0;
+    var days = Math.max(0, parseInt(rule.max_stay_per_entry || rule.visa_free_duration || rule.voa_duration, 10) || 0);
     var required = rule.entry_rule === 'visa_required';
 
     h += '<div class="result-head"><div>';
@@ -105,7 +105,8 @@
 
     h += '<ul class="result-list">';
     if (!required && days > 0) h += '<li><strong>Max stay per entry</strong><span>' + days + ' days</span></li>';
-    if (rule.extendable && rule.extension_days > 0) h += '<li><strong>Extension</strong><span>Extendable in-country by up to ' + rule.extension_days + ' days</span></li>';
+    var extDays = parseInt(rule.extension_days, 10) || 0;
+    if (rule.extendable && extDays > 0) h += '<li><strong>Extension</strong><span>Extendable in-country by up to ' + extDays + ' days</span></li>';
     else if (!required) h += '<li><strong>Extension</strong><span>No in-country extension on file</span></li>';
     if (typeof rule.multiple_entries_allowed === 'boolean' && !required) h += '<li><strong>Entries</strong><span>' + (rule.multiple_entries_allowed ? 'Multiple entries allowed' : 'Single entry') + '</span></li>';
     (rule.conditions || []).forEach(function (c) { h += '<li><strong>Note</strong><span>' + esc(c) + '</span></li>'; });
