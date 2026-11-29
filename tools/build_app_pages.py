@@ -610,7 +610,7 @@ settings; the app will then stop being able to run a practice session.</p>
 Store, at most once a year, for the age range of the person using the device (for example "under 13" or "18 and
 over"). The store decides whether to share it, and you or your child's parent can decline. ChewPaca keeps only that age
 range, on this device, and uses it only to tailor the app — for example, to say that the store will ask a parent to
-approve a purchase. It is never sent to us or anyone else, and it is not included in backups. The child age you choose
+approve a purchase. It is never sent to us or anyone else, and it is not included in ChewPaca's backup file (like the rest of the app's data, it can be part of your phone's own backup to your Google or Apple account). The child age you choose
 during setup is a practice setting for your child, not a check of your age.</p>
 
 <h2>Phone backups</h2>
