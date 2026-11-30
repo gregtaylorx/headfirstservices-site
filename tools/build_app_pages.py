@@ -40,6 +40,10 @@ PROCESSORS = {
             "Push notifications on Android", "Device push token and notification content", "United States"),
     "apns": ('<a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Inc. (Apple Push Notification service)</a>',
              "Push notifications on iPhone", "Device push token and notification content", "United States"),
+    "groq": ('<a href="https://groq.com/privacy" target="_blank" rel="noopener">Groq</a>',
+             "AI packing suggestions and insights (Pro, only when your phone can't run the AI itself)",
+             "Trip summary, packing-list item names and a summary of your packing feedback (no name, email or account ID)",
+             "United States"),
     "openmeteo": ('<a href="https://open-meteo.com/en/terms" target="_blank" rel="noopener">Open-Meteo</a>',
                   "Weather forecasts", "Destination coordinates only (no personal identifiers)", "European Union"),
 }
@@ -289,9 +293,9 @@ STORE = {
 }
 
 # Store age-signal paragraphs (from each app's NonCode/PRIVACY_AGE_SIGNAL_DRAFT.md, 2026-11-23)
-AGE_VS = "\n<p><strong>Age range from your app store.</strong> Where the law requires it, VisaStay asks Google Play or the App Store, at most once a year, for the age range of the person using the device (under 13, 13 to 15, 16 to 17, or 18 and over). The store decides whether to share it, and you or a parent can decline. VisaStay keeps only that age range, and whether a parent has approved the app on a family account, on this device, and uses them only to provide an age-appropriate experience. They are never sent to us or anyone else and are never used for advertising, analytics or profiling. On Android they are not included in backups; on iPhone they are part of the app's normal device data and can be included in your device backup. For users under 13, the app works the same and collects the same information; the only change is a one-time notice. If a parent approved VisaStay through the family's store account, it says what we keep and why and how a parent can ask us to see or delete it. If not, it asks the child to get a parent's approval in Google Family Link or Apple Screen Time.</p>"
-AGE_ZL = '\n<p><strong>Age range from your app store.</strong> Where the law requires it, ZoneLink asks Google Play or the App Store, at most once a year, for the age range of the person using the device (for example "under 13," "13 to 15" or "18 and over"), and whether a parent or guardian manages the account. The store decides whether to share it, and you or your child\'s parent can decline. ZoneLink keeps only that age range and the parent-managed yes/no, in the app\'s settings on this device. It is never sent to us or anyone else, and we don\'t use it for ads or profiling (ZoneLink has no ads). Because it\'s stored with the app\'s other settings, it can be included in your phone\'s own Android or iCloud backup, which stays in your Google or Apple account. If the store reports that the user is under 13, ZoneLink works exactly the same: nothing is blocked or hidden, and you can still create an account. Purchases are approved by a parent through the store\'s own family controls (Google Family Link or Apple\'s Ask to Buy), not by ZoneLink.</p>'
-AGE_TG = '\n<p><strong>Age range from your app store.</strong> Where the law requires it, TripGear asks Google Play or the App Store for the age range of the person using the device (for example "under 13", "13–15", "16–17" or "18 and over"). It asks at most once a year; if the store can\'t answer, it tries again the next time you open the app. The store decides whether to share the age range, and you or a parent can decline. TripGear keeps only that age range and the date it asked, in the device\'s secure storage (Android Keystore, iOS Keychain), and uses it only to adjust the app. It is never sent to us, to our service providers, or to TripGear\'s AI features. On Android it is excluded from device backups. On iPhone it is kept in the Keychain, which is included, encrypted, in iCloud and encrypted computer backups. If the store says the user is under 13, nothing is blocked and your lists, weather, debriefs and insights work as usual, but these features are turned off: AI packing suggestions and insights, Share TripGear (your personal invite link and QR code), Send feedback (a link to our support page appears instead), and shared lists (sharing a list, joining one from a link, and accepting email invitations).</p>'
+AGE_VS = "\n<p><strong>Age range from your app store.</strong> Where the law requires it, VisaStay asks Google Play or the App Store, at most once a year, for the age range of the person using the device (under 13, 13 to 15, 16 to 17, or 18 and over). The store decides whether to share it, and you or a parent can decline. VisaStay keeps only that age range, and whether a parent has approved the app on a family account, on this device, and uses them only to provide an age-appropriate experience. They are never sent to us or anyone else and are never used for advertising, analytics or profiling. On Android they are not included in backups. On iPhone they are kept in the Keychain for this device only: they stay inside that iPhone's own encrypted backups and do not move to a new phone. For users under 13, the app works the same and collects the same information; the only change is a one-time notice. If a parent approved VisaStay through the family's store account, it says what we keep and why and how a parent can ask us to see or delete it. If not, it asks the child to get a parent's approval in Google Family Link or Apple Screen Time.</p>"
+AGE_ZL = '\n<p><strong>Age range from your app store.</strong> Where the law requires it, ZoneLink asks Google Play or the App Store, at most once a year, for the age range of the person using the device (for example "under 13," "13 to 15" or "18 and over"), and whether a parent or guardian manages the account. The store decides whether to share it, and you or your child\'s parent can decline. ZoneLink keeps only that age range and the parent-managed yes/no, in encrypted storage on this device, along with the date it last asked. It is never sent to us or anyone else, and we don\'t use it for ads or profiling (ZoneLink has no ads). On Android it is not included in backups. On iPhone it is kept in the Keychain for this device only: it stays inside that iPhone\'s own encrypted backups and does not move to a new phone. If the store reports that the user is under 13, ZoneLink works exactly the same: nothing is blocked or hidden, and you can still create an account. Purchases are approved by a parent through the store\'s own family controls (Google Family Link or Apple\'s Ask to Buy), not by ZoneLink.</p>'
+AGE_TG = '\n<p><strong>Age range from your app store.</strong> Where the law requires it, TripGear asks Google Play or the App Store for the age range of the person using the device (for example "under 13", "13–15", "16–17" or "18 and over"). It asks at most once a year; if the store can\'t answer, it tries again the next time you open the app. The store decides whether to share the age range, and you or a parent can decline. TripGear keeps only that age range and the date it asked, in the device\'s secure storage (Android Keystore, iOS Keychain), and uses it only to adjust the app. It is never sent to us, to our service providers, or to TripGear\'s AI features. On Android it is excluded from device backups. On iPhone it is kept in the Keychain for this device only: it stays inside that iPhone\'s own encrypted backups and does not move to a new phone. If the store says the user is under 13, nothing is blocked and your lists, weather, debriefs and insights work as usual, but these features are turned off: AI packing suggestions and insights, Share TripGear (your personal invite link and QR code), Send feedback (a link to our support page appears instead), and shared lists (sharing a list, joining one from a link, and accepting email invitations).</p>'
 
 # Section 10 for apps that read the store age signal: says plainly what happens for under-13 users
 # instead of "we do not knowingly collect" (2026-11-23).
@@ -328,7 +332,7 @@ APPS = []
 
 # ---------------- VisaStay ----------------
 APPS.append(dict(
-    privacy_updated="November 23, 2026", privacy_age_signal=AGE_VS,
+    privacy_updated="November 30, 2026", privacy_age_signal=AGE_VS,
     slug="visastay", name="VisaStay", tagline_lc="a visa day and tax residency tracker for frequent travelers",
     suite="Part of the Outbound Suite by HeadFirst Services.", released=True,
     support_email="support@headfirstservices.com", biometric=True, own_faq=True,
@@ -403,7 +407,7 @@ consequences of relying on information in the app.</p>""",
 
 # ---------------- ZoneLink ----------------
 APPS.append(dict(
-    privacy_updated="November 23, 2026", privacy_age_signal=AGE_ZL,
+    privacy_updated="November 30, 2026", privacy_age_signal=AGE_ZL,
     slug="zonelink", name="ZoneLink", tagline_lc="a visual, sleep-aware time-zone planner",
     suite="Part of the Outbound Suite by HeadFirst Services.", released=True,
     support_email="support@headfirstservices.com", biometric=True,
@@ -459,17 +463,28 @@ not liable for missed or mistimed meetings.</p>""",
 
 # ---------------- TripGear ----------------
 APPS.append(dict(
-    privacy_updated="November 23, 2026", privacy_age_signal=AGE_TG,
+    privacy_updated="November 30, 2026", privacy_age_signal=AGE_TG,
     slug="tripgear", name="TripGear", tagline_lc="weather-aware packing lists that learn from every trip",
     suite="Part of the Outbound Suite by HeadFirst Services. Coming to the App Store and Google Play.", released=False,
     support_email="support@headfirstservices.com", biometric=False,
-    processors=["supabase", "revenuecat", "openmeteo", "google", "apple"],
+    processors=["supabase", "revenuecat", "groq", "resend", "openmeteo", "google", "apple"],
     privacy_collect="""
 <h3>Packing data</h3>
 <p>Packing lists you create: destinations, travel dates, trip purpose, transport type, bag type, activities, and the
 items on each list with their status (packed / used / not used / wish I'd brought). Templates, favorite items, bag
 profiles, outfits, and notes you save. Post-trip debriefs you submit, used to improve your future lists — within your
 account only.</p>
+<h3>AI suggestions (Pro)</h3>
+<p>When you use Pack for me or post-trip insights, TripGear first tries to run the AI on your phone, where nothing
+leaves the device. If your phone can't, we send a summary of the trip (length, purpose, bag, laundry access, transport,
+destination countries, activities), a weather summary, the item names on the list, and a summary of your past packing
+feedback (for example "packed on 4 trips, never used") to our AI provider, Groq, to generate the suggestions. We do not
+send your name, email address, account ID or exact location. Item names are whatever you type, so avoid putting
+personal details in them. Groq processes this only to return the result, does not use it to train models, and does not
+keep it after responding. AI features are optional; you can use TripGear without them.</p>
+<h3>Feedback</h3>
+<p>If you send feedback from the app, your message and your account email address are emailed to us through our email
+provider, Resend, so we can reply.</p>
 <h3>Location</h3>
 <p>TripGear does not use your device location. To get a forecast, it sends the coordinates of the destination you
 chose to our weather provider.</p>""",
