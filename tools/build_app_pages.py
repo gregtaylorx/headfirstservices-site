@@ -44,6 +44,8 @@ PROCESSORS = {
              "AI packing suggestions and insights (Pro, only when your phone can't run the AI itself)",
              "Trip summary, packing-list item names and a summary of your packing feedback (no name, email or account ID)",
              "United States"),
+    "sentry": ('<a href="https://sentry.io/privacy/" target="_blank" rel="noopener">Functional Software, Inc. (Sentry)</a>',
+               "Crash reporting", "Error details, app version, device model, OS version, random installation ID", "United States"),
     "openmeteo": ('<a href="https://open-meteo.com/en/terms" target="_blank" rel="noopener">Open-Meteo</a>',
                   "Weather forecasts", "Destination coordinates only (no personal identifiers)", "European Union"),
 }
@@ -83,7 +85,7 @@ def privacy_common_tail(a):
 <h2>5. Data Retention</h2>
 <p>Your data is kept for as long as your account exists. When you delete your account, all personal data associated
 with it is permanently deleted from our systems within <strong>7 days</strong>, except where retention is required by
-applicable law. Anonymized, non-identifiable aggregates may be kept indefinitely.</p>
+applicable law. Anonymized, non-identifiable aggregates may be kept indefinitely.{a.get('retention_extra', '')}</p>
 
 <h2>6. Your Rights</h2>
 <p>Depending on where you live, you may have the right to:</p>
@@ -151,7 +153,7 @@ def privacy_account_app(a):
 {ACCOUNT_BLOCK.format(name=a['name'])}
 {a['privacy_collect']}{a.get('privacy_age_signal', '')}
 {BIOMETRIC_BLOCK if a.get('biometric') else ''}
-{NO_TRACKING_BLOCK}
+{a.get('no_tracking_block', NO_TRACKING_BLOCK)}
 {PAYMENT_BLOCK}
 
 <h2>2. How We Use Your Information</h2>
@@ -336,7 +338,16 @@ APPS.append(dict(
     slug="visastay", name="VisaStay", tagline_lc="a visa day and tax residency tracker for frequent travelers",
     suite="Part of the Outbound Suite by HeadFirst Services.", released=True,
     support_email="support@headfirstservices.com", biometric=True, own_faq=True,
-    processors=["supabase", "resend", "revenuecat", "fcm", "apns", "google", "apple"],
+    processors=["supabase", "resend", "revenuecat", "fcm", "apns", "sentry", "google", "apple"],
+    no_tracking_block=(
+        "<h3>Device and usage data</h3>"
+        "<p>We do not collect analytics, advertising identifiers or behavioral tracking data, and the app contains no "
+        "advertising SDK. If the app crashes or hits an error, it sends a crash report to Sentry: the error details, app "
+        "version, device model, operating system version and a random installation ID. Crash reports don't include your "
+        "name, email, trips or passport details, and we don't store your IP address. You can turn them off in "
+        "Profile → Send crash reports.</p>"
+    ),
+    retention_extra=" Crash reports are kept for up to 90 days.",
     privacy_collect="""
 <h3>Profile information</h3>
 <p>Your <strong>passport nationality</strong> and <strong>home currency</strong>, used to work out visa rules and show

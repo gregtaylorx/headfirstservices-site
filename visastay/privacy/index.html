@@ -66,7 +66,7 @@ so we can follow up.</p>
 gets access to your photo library and the photo is not uploaded.</p>
 <p><strong>Age range from your app store.</strong> Where the law requires it, VisaStay asks Google Play or the App Store, at most once a year, for the age range of the person using the device (under 13, 13 to 15, 16 to 17, or 18 and over). The store decides whether to share it, and you or a parent can decline. VisaStay keeps only that age range, and whether a parent has approved the app on a family account, on this device, and uses them only to provide an age-appropriate experience. They are never sent to us or anyone else and are never used for advertising, analytics or profiling. On Android they are not included in backups. On iPhone they are kept in the Keychain for this device only: they stay inside that iPhone's own encrypted backups and do not move to a new phone. For users under 13, the app works the same and collects the same information; the only change is a one-time notice. If a parent approved VisaStay through the family's store account, it says what we keep and why and how a parent can ask us to see or delete it. If not, it asks the child to get a parent's approval in Google Family Link or Apple Screen Time.</p>
 <h3>Biometric lock (optional)</h3><p>If you turn on biometric app lock, authentication is handled entirely by your device's operating system (Face ID or fingerprint). <strong>We never receive, transmit, or store any biometric data</strong> — the app only stores a yes/no setting on your device.</p>
-<h3>Device and usage data</h3><p>We do not collect analytics, crash reports, advertising identifiers, or behavioral tracking data, and the app contains no third-party analytics or advertising SDK.</p>
+<h3>Device and usage data</h3><p>We do not collect analytics, advertising identifiers or behavioral tracking data, and the app contains no advertising SDK. If the app crashes or hits an error, it sends a crash report to Sentry: the error details, app version, device model, operating system version and a random installation ID. Crash reports don't include your name, email, trips or passport details, and we don't store your IP address. You can turn them off in Profile → Send crash reports.</p>
 <h3>Purchases</h3><p>Purchases are processed by the Apple App Store or Google Play, with <strong>RevenueCat</strong> managing your Pro status. We receive only whether Pro is active. Your payment card details are never sent to or stored by us.</p>
 
 <h2>2. How We Use Your Information</h2>
@@ -95,6 +95,7 @@ required. No other third parties receive your personal data.</p>
   <tr><td><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat Inc.</a></td><td>Purchase management</td><td>App store purchase receipts and Pro status</td><td>United States</td></tr>
   <tr><td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google LLC (Firebase Cloud Messaging)</a></td><td>Push notifications on Android</td><td>Device push token and notification content</td><td>United States</td></tr>
   <tr><td><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Inc. (Apple Push Notification service)</a></td><td>Push notifications on iPhone</td><td>Device push token and notification content</td><td>United States</td></tr>
+  <tr><td><a href="https://sentry.io/privacy/" target="_blank" rel="noopener">Functional Software, Inc. (Sentry)</a></td><td>Crash reporting</td><td>Error details, app version, device model, OS version, random installation ID</td><td>United States</td></tr>
   <tr><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google LLC</a></td><td>Sign in with Google</td><td>Your email address (only if you choose Google sign-in)</td><td>United States</td></tr>
   <tr><td><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Inc.</a></td><td>Sign in with Apple</td><td>Your email address or Apple relay address (only if you choose Apple sign-in)</td><td>United States</td></tr>
 </table></div>
@@ -103,7 +104,7 @@ required. No other third parties receive your personal data.</p>
 <h2>5. Data Retention</h2>
 <p>Your data is kept for as long as your account exists. When you delete your account, all personal data associated
 with it is permanently deleted from our systems within <strong>7 days</strong>, except where retention is required by
-applicable law. Anonymized, non-identifiable aggregates may be kept indefinitely.</p>
+applicable law. Anonymized, non-identifiable aggregates may be kept indefinitely. Crash reports are kept for up to 90 days.</p>
 
 <h2>6. Your Rights</h2>
 <p>Depending on where you live, you may have the right to:</p>
