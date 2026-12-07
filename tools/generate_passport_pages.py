@@ -175,7 +175,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
       </tbody>
     </table>
     </div>
-
+⟦UNCONFIRMED_NOTE⟧
     <div class="note-box" style="margin:24px 0;">
       ⟦DATA_DATE_LINE⟧Visa rules are provided for planning purposes and are not legal or immigration advice. Entry requirements can change without notice — always confirm current requirements with the relevant embassy or consulate before you travel.
     </div>
@@ -278,6 +278,8 @@ def build_row(dest, pp=""):
         stay = "No limit"
     else:
         stay = f"{m} days"
+    if dest.get("v") is False:
+        stay += ' <span title="Unable to confirm with an official source yet, check before you travel." style="color:var(--color-text-muted);">*</span>'
 
     if extendable:
         ext = f"Yes (+{xd} days)" if xd else "Yes"
@@ -396,6 +398,7 @@ def generate(code):
         "⟦REQUIRED_COUNT⟧": str(required),
         "⟦SCHENGEN_NOTE⟧": schengen_note,
         "⟦TABLE_ROWS⟧": table_rows,
+        "⟦UNCONFIRMED_NOTE⟧": ('    <p style="color:var(--color-text-muted); font-size:13px; margin-top:8px;">* Unable to confirm with an official source yet, check before you travel.</p>\n' if any(d.get("v") is False for d in destinations) else ""),
         "⟦FAQ1_ANSWER⟧": faq1,
         "⟦FAQ2_ANSWER⟧": faq2,
         "⟦REGION⟧": region,

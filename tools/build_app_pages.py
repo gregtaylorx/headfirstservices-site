@@ -334,7 +334,7 @@ APPS = []
 
 # ---------------- VisaStay ----------------
 APPS.append(dict(
-    privacy_updated="November 30, 2026", privacy_age_signal=AGE_VS,
+    privacy_updated="December 7, 2026", privacy_age_signal=AGE_VS,
     slug="visastay", name="VisaStay", tagline_lc="a visa day and tax residency tracker for frequent travelers",
     suite="Part of the Outbound Suite by HeadFirst Services.", released=True,
     support_email="support@headfirstservices.com", biometric=True, own_faq=True,
