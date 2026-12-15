@@ -534,6 +534,7 @@ unsuitable for your trip.</p>""",
             ("Does it work for trips with several stops?", "Yes. Add every leg; each destination gets its own weather, and the list merges them."),
             ("How far ahead can it check the weather?", "Live forecasts cover about 16 days ahead. For trips further out, TripGear uses last year's weather for the same dates."),
             ("Does it work offline?", "Yes. Saved lists stay available without a signal."),
+            ("Which languages does TripGear support?", "English for now. Spanish, Portuguese (Brazil), French, German, Chinese (Simplified), Japanese and Korean are coming soon; TripGear will then follow your phone's language, with English for any other."),
         ]),
         ("Pro and your data", [
             ("Is TripGear free?", "Yes — you can build complete lists for free. Pro adds unlimited lists, templates and bag profiles, laundry and re-wear planning, shared lists, and learning from your post-trip debriefs."),
@@ -747,6 +748,7 @@ CHEWPACA_FAQ = [
         ("Where should I put the phone?", "Propped up, facing your child, roughly at the far side of their plate — about an arm's length away (20–28 in / 50–70 cm). It needs to see their face, so put it somewhere it will not get knocked. A cheap phone stand helps; leaning it against a glass works too. Your child should never hold the phone. If it gets picked up or moved, the app pauses rather than guessing."),
         ("It says the camera cannot see a face", "Usually one of three things: the phone is too far away, the room is too dim, or your child is looking down at their plate. Move the phone closer, add light, and angle it slightly upward toward their face."),
         ("Does it use the microphone?", "No. ChewPaca only uses the camera, and never records it."),
+        ("Which languages does ChewPaca support?", "English for now. Spanish, Arabic, French, Portuguese, Indonesian, German, Japanese, Korean, Italian and Chinese (Traditional) are coming soon in an update; ChewPaca will then follow your phone's language, with English for any other."),
     ]),
     ("Running a session", [
         ("How long should we practice?", "One meal a day, at least for the first week. That is not a limitation we added to be annoying — practicing a little and often works considerably better than drilling, and pushing harder tends to turn mealtimes into a struggle."),
