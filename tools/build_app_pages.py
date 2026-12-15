@@ -750,15 +750,15 @@ CHEWPACA_FAQ = [
     ]),
     ("Running a session", [
         ("How long should we practice?", "One meal a day, at least for the first week. That is not a limitation we added to be annoying — practicing a little and often works considerably better than drilling, and pushing harder tends to turn mealtimes into a struggle."),
-        ("Nothing happened when my child chewed with their mouth open", "That is deliberate. ChewPaca only ever responds to success. When your child keeps chewing with their lips closed, their alpaca or horse chews along and footprints appear, one by one. When they do not, nothing happens at all — no buzzer, no red mark, no tally. Children learn this skill faster from being caught doing it right than from being corrected doing it wrong."),
+        ("Nothing happened when my child chewed with their mouth open", "That is deliberate. ChewPaca only ever responds to success. When your child keeps chewing with their lips closed, their alpaca, horse or lamb chews along and footprints appear, one by one. When they do not, nothing happens at all — no buzzer, no red mark, no tally. Children learn this skill faster from being caught doing it right than from being corrected doing it wrong."),
         ("What do I actually do during the meal?", "Not much, and that is the point. At the end of each round the app prompts you with one short sentence to say out loud — something specific like \"I noticed your lips stayed together while you chewed.\" That sentence is the part that teaches. The animal holds your child's attention; your praise is what makes the habit stick."),
         ("How do I stop a session?", "Press and hold the ✕ in the corner for about a second. It takes a deliberate hold so a stray finger cannot end the meal."),
     ]),
     ("The animals", [
-        ("Alpaca or horse?", "Either. When you set up a child, choose an alpaca or a horse and pick its look — coat color, and for an alpaca a scarf and backpack, or for a horse an optional white blaze and a saddle and bedroll in colors of your choice. Give it a name, or tap <strong>Surprise me</strong>."),
-        ("What happens when a reward is delivered?", "Your child's animal walks off to the barn, and they choose a new one — alpaca or horse, any look. Every animal stays in the barn for good. Tap an animal there to watch its walk again; tap its name to rename it."),
-        ("Can my child use ChewPaca without the animal on screen?", "Yes. On the home screen, switch <strong>Alpaca</strong> (or <strong>Horse</strong>) off for a plain progress ring with green lines instead. For ages 11–13 this is the default, and either way your child can switch it themselves."),
-        ("What is the sound at the end of each round?", "A soft hum from the alpaca, or a quiet nicker from the horse. It is your cue to say something, because you probably can't see the screen from across the table. Turn it off with the <strong>Sound</strong> button on the home screen."),
+        ("Alpaca, horse or lamb?", "Any of them. When you set up a child, choose an alpaca, a horse or a lamb and pick its look — coat color, and for an alpaca a scarf and backpack, for a horse an optional white blaze and a saddle and bedroll in colors of your choice, or for a lamb wool, face and bandana colors and an optional bell. Give it a name, or tap <strong>Surprise me</strong>."),
+        ("What happens when a reward is delivered?", "Your child's animal walks off to the barn, and they choose a new one — alpaca, horse or lamb, any look. Every animal stays in the barn for good. Tap an animal there to watch its walk again; tap its name to rename it."),
+        ("Can my child use ChewPaca without the animal on screen?", "Yes. On the home screen, switch <strong>Alpaca</strong> (or <strong>Horse</strong>, or <strong>Lamb</strong>) off for a plain progress ring with green lines instead. For ages 11–13 this is the default, and either way your child can switch it themselves."),
+        ("What is the sound at the end of each round?", "A soft hum from the alpaca, a quiet nicker from the horse, or a soft bleat from the lamb. It is your cue to say something, because you probably can't see the screen from across the table. Turn it off with the <strong>Sound</strong> button on the home screen."),
         ("Can my child start practice on their own?", "Yes. If you set a parent PIN in Settings, your child can still start a session and switch the animal or sound on and off. The PIN is only asked for Settings, bonus tokens, confirming a reward was delivered, adding a child, and practicing beyond the daily limit. Bonus tokens always need a grown-up: without a PIN, the app asks a quick grown-up question instead."),
     ]),
     ("Tokens and rewards", [
@@ -995,6 +995,10 @@ level-adjusted for the app:</p>
   <li>“Horse Whinny 1.wav” by GoodListener — <a href="https://freesound.org/s/322445/" target="_blank" rel="noopener">freesound.org/s/322445</a> — licensed <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.</li>
   <li>“horse neigh shortened.wav” by shadoWisp — <a href="https://freesound.org/s/269571/" target="_blank" rel="noopener">freesound.org/s/269571</a> — CC0.</li>
   <li>“Renill de cavall / Horse Neigh” by Salsero_classic — <a href="https://freesound.org/s/826753/" target="_blank" rel="noopener">freesound.org/s/826753</a> — CC0.</li>
+</ul>
+<p>Lamb sounds from <a href="https://freesound.org" target="_blank" rel="noopener">freesound.org</a>:</p>
+<ul>
+  <li>Sound 488573 by pesticideX — <a href="https://freesound.org/s/488573/" target="_blank" rel="noopener">freesound.org/s/488573</a> — CC0.</li>
 </ul>
 
 <h2>Get the app</h2>
