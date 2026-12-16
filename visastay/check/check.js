@@ -64,6 +64,7 @@
     var pName = nameOf(PASSPORTS, pp), dName = nameOf(DESTS, dd);
     var route = flag(pp) + ' ' + esc(pName) + ' passport → ' + flag(dd) + ' ' + esc(dName);
     var info = INFO_URLS[dd] || (SCHENGEN.indexOf(dd) >= 0 ? SCHENGEN_URL : null);
+    if (info && !/^https:\/\//i.test(info)) info = null;  // only ever link out to https: pages
     var infoLink = info ? '<a href="' + esc(info) + '" target="_blank" rel="noopener">official visa information ↗</a>' : 'the destination\'s embassy or consulate';
     var rule = data && data.rule;
     var h = '<div class="result-card">';
