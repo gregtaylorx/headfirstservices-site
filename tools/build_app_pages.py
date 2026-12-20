@@ -151,7 +151,7 @@ def privacy_account_app(a):
 
 <h2>1. Information We Collect</h2>
 {ACCOUNT_BLOCK.format(name=a['name'])}
-{a['privacy_collect']}{a.get('privacy_age_signal', '')}
+{a['privacy_collect']}{a.get('privacy_age_signal', '')}{a.get('privacy_collect_extra', '')}
 {BIOMETRIC_BLOCK if a.get('biometric') else ''}
 {a.get('no_tracking_block', NO_TRACKING_BLOCK)}
 {PAYMENT_BLOCK}
@@ -334,7 +334,8 @@ APPS = []
 
 # ---------------- VisaStay ----------------
 APPS.append(dict(
-    privacy_updated="December 7, 2026", privacy_age_signal=AGE_VS,
+    privacy_updated="December 20, 2026", privacy_age_signal=AGE_VS,
+    privacy_collect_extra='\n<p><strong>Sign-in protection (restore key, Android).</strong> When VisaStay opens on an Android phone with no signed-in account, it checks whether a restore key (passkey) from your previous phone can sign you back in. For that check we briefly store a one-way hash of your IP address with the sign-in request, and use it only to limit repeated attempts from the same network. The hash isn\'t linked to your account and is deleted automatically within minutes. Legal basis: our legitimate interest in keeping accounts secure (GDPR Art. 6(1)(f)).</p>',
     slug="visastay", name="VisaStay", tagline_lc="a visa day and tax residency tracker for frequent travelers",
     suite="Part of the Outbound Suite by HeadFirst Services.", released=True,
     support_email="support@headfirstservices.com", biometric=True, own_faq=True,
@@ -419,6 +420,7 @@ consequences of relying on information in the app.</p>""",
 # ---------------- ZoneLink ----------------
 APPS.append(dict(
     privacy_updated="November 30, 2026", privacy_age_signal=AGE_ZL,
+    privacy_collect_extra='\n<p><strong>Sign-in protection (restore key, Android).</strong> When ZoneLink opens on an Android phone with no signed-in account, it checks whether a restore key (passkey) from your previous phone can sign you back in. For that check we briefly store a one-way, salted hash of your IP address with the sign-in request, and use it only to limit repeated attempts from the same network. The hash can\'t be turned back into your IP address, isn\'t linked to your account, and is deleted automatically within 10 minutes. Legal basis: our legitimate interest in keeping accounts secure (GDPR Art. 6(1)(f)).</p>',
     slug="zonelink", name="ZoneLink", tagline_lc="a visual, sleep-aware time-zone planner",
     suite="Part of the Outbound Suite by HeadFirst Services.", released=True,
     support_email="support@headfirstservices.com", biometric=True,
