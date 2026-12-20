@@ -17,8 +17,8 @@ Edit the content here, not the generated HTML.
 import html, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-UPDATED = "November 14, 2026"
-COMPANY = "HeadFirstServices LLC"
+UPDATED = "December 20, 2026"
+COMPANY = "Head First Services LLC"
 PRIVACY_EMAIL = "privacy@headfirstservices.com"
 
 # --------------------------------------------------------------------------
@@ -476,7 +476,7 @@ not liable for missed or mistimed meetings.</p>""",
 
 # ---------------- TripGear ----------------
 APPS.append(dict(
-    privacy_updated="November 30, 2026", privacy_age_signal=AGE_TG,
+    privacy_updated="December 20, 2026", privacy_age_signal=AGE_TG,
     slug="tripgear", name="TripGear", tagline_lc="weather-aware packing lists that learn from every trip",
     suite="Part of the Outbound Suite by HeadFirst Services. Coming to the App Store and Google Play.", released=False,
     support_email="support@headfirstservices.com", biometric=False,
@@ -596,7 +596,7 @@ APPS.append(dict(
     slug="chewpaca", name="ChewPaca", tagline_lc="an app that helps children learn to chew with their mouths closed",
     suite="An app for families by HeadFirst Services.", released=True, no_account=True,
     support_email="ChewPaca@HeadFirstServices.com",
-    privacy_updated="November 23, 2026",
+    privacy_updated="December 20, 2026",
 ))
 
 # ChewPaca pages are written out in full below (no account, no server).
@@ -697,7 +697,7 @@ help.</p>
 <h2>Contact</h2>
 <p>Questions about privacy: <a href="mailto:privacy@headfirstservices.com">privacy@headfirstservices.com</a><br>
 Help with the app: <a href="mailto:ChewPaca@HeadFirstServices.com">ChewPaca@HeadFirstServices.com</a></p>
-<p>ChewPaca is made by HeadFirstServices LLC, Washington State, USA.</p>
+<p>ChewPaca is made by Head First Services LLC, Washington State, USA.</p>
 """
 
 CHEWPACA_TERMS_HEAD = f"""
