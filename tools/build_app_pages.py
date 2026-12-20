@@ -337,7 +337,7 @@ APPS.append(dict(
     privacy_updated="December 20, 2026", privacy_age_signal=AGE_VS,
     privacy_collect_extra='\n<p><strong>Sign-in protection (restore key, Android).</strong> When VisaStay opens on an Android phone with no signed-in account, it checks whether a restore key (passkey) from your previous phone can sign you back in. For that check we briefly store a one-way hash of your IP address with the sign-in request, and use it only to limit repeated attempts from the same network. The hash isn\'t linked to your account and is deleted automatically within minutes. Legal basis: our legitimate interest in keeping accounts secure (GDPR Art. 6(1)(f)).</p>',
     slug="visastay", name="VisaStay", tagline_lc="a visa day and tax residency tracker for frequent travelers",
-    suite="Part of the Outbound Suite by HeadFirst Services.", released=True,
+    suite="Part of the Outbound Suite by Head First Services LLC.", released=True,
     support_email="support@headfirstservices.com", biometric=True, own_faq=True,
     processors=["supabase", "resend", "revenuecat", "fcm", "apns", "sentry", "google", "apple"],
     no_tracking_block=(
@@ -422,7 +422,7 @@ APPS.append(dict(
     privacy_updated="December 20, 2026", privacy_age_signal=AGE_ZL,
     privacy_collect_extra='\n<p><strong>Sign-in protection (restore key, Android).</strong> When ZoneLink opens on an Android phone with no signed-in account, it checks whether a restore key (passkey) from your previous phone can sign you back in. For that check we briefly store a one-way, salted hash of your IP address with the sign-in request, and use it only to limit repeated attempts from the same network. The hash can\'t be turned back into your IP address, isn\'t linked to your account, and is deleted automatically within 10 minutes. Legal basis: our legitimate interest in keeping accounts secure (GDPR Art. 6(1)(f)).</p>',
     slug="zonelink", name="ZoneLink", tagline_lc="a visual, sleep-aware time-zone planner",
-    suite="Part of the Outbound Suite by HeadFirst Services.", released=True,
+    suite="Part of the Outbound Suite by Head First Services LLC.", released=True,
     support_email="support@headfirstservices.com", biometric=True,
     processors=["supabase", "revenuecat", "google", "apple"],
     privacy_collect="""
@@ -478,7 +478,7 @@ not liable for missed or mistimed meetings.</p>""",
 APPS.append(dict(
     privacy_updated="December 20, 2026", privacy_age_signal=AGE_TG,
     slug="tripgear", name="TripGear", tagline_lc="weather-aware packing lists that learn from every trip",
-    suite="Part of the Outbound Suite by HeadFirst Services. Coming to the App Store and Google Play.", released=False,
+    suite="Part of the Outbound Suite by Head First Services LLC. Coming to the App Store and Google Play.", released=False,
     support_email="support@headfirstservices.com", biometric=False,
     processors=["supabase", "revenuecat", "groq", "resend", "openmeteo", "google", "apple"],
     privacy_collect="""
@@ -555,7 +555,7 @@ unsuitable for your trip.</p>""",
 # ---------------- CostSync (draft, unreleased) ----------------
 APPS.append(dict(
     slug="costsync", name="CostSync", tagline_lc="trip-based, multi-currency travel spending",
-    suite="Part of the Outbound Suite by HeadFirst Services. Coming to the App Store and Google Play.", released=False,
+    suite="Part of the Outbound Suite by Head First Services LLC. Coming to the App Store and Google Play.", released=False,
     draft=True, support_email="support@headfirstservices.com", biometric=True,
     processors=["supabase", "revenuecat", "google", "apple"],
     privacy_collect="""
@@ -594,7 +594,7 @@ against your statements before relying on them.</p>""",
 # ---------------- ChewPaca (no account) ----------------
 APPS.append(dict(
     slug="chewpaca", name="ChewPaca", tagline_lc="an app that helps children learn to chew with their mouths closed",
-    suite="An app for families by HeadFirst Services.", released=True, no_account=True,
+    suite="An app for families by Head First Services LLC.", released=True, no_account=True,
     support_email="ChewPaca@HeadFirstServices.com",
     privacy_updated="December 20, 2026",
 ))
@@ -785,7 +785,7 @@ def nav(a):
   <div class="container">
     <a class="brand-mark" href="/">
       <span class="mono">HF</span>
-      HeadFirst Services
+      Head First Services LLC
     </a>
     <div class="nav-links">
       <a href="/{a['slug']}/">{a['name']}</a>
@@ -826,12 +826,12 @@ def footer(a):
         <h4>Contact</h4>
         <ul>
           <li><a href="mailto:{a['support_email']}">{a['support_email']}</a></li>
-          <li><a href="/">HeadFirst Services</a></li>
+          <li><a href="/">Head First Services LLC</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; 2026 HeadFirst Services. All rights reserved.</span>
+      <span>&copy; 2026 Head First Services LLC. All rights reserved.</span>
     </div>
   </div>
 </footer>"""
@@ -1031,7 +1031,7 @@ name, progress, or any video — there is no ChewPaca server.</p>
     body = f"Please%20delete%20my%20{a['name']}%20account%20and%20all%20associated%20data.%0A%0AEmail%20address%20on%20the%20account%3A%20"
     return f"""
 <p>{a['name']} has its own account, separate from our other apps. Deleting it never affects your accounts in other
-HeadFirst Services apps.</p>
+Head First Services LLC apps.</p>
 
 <h2>Fastest: delete in the app</h2>
 <ol>
@@ -1157,18 +1157,18 @@ def build_hub():
     <li><a href="/{s}/delete-account/">{dl}</a></li>
   </ul>
 </div>""")
-    body = ('<p>Each HeadFirst Services app has its own privacy policy, terms, and account. Choose your app:</p>\n'
+    body = ('<p>Each Head First Services LLC app has its own privacy policy, terms, and account. Choose your app:</p>\n'
             '<div class="grid grid-3">\n' + "\n".join(rows) + '\n</div>\n'
             '<p style="margin-top:32px;">Privacy questions: <a href="mailto:privacy@headfirstservices.com">privacy@headfirstservices.com</a> · '
             'Support: <a href="mailto:support@headfirstservices.com">support@headfirstservices.com</a></p>')
-    hub_app = dict(slug="", name="HeadFirst Services", suite="Mobile app development studio.", support_email="support@headfirstservices.com")
+    hub_app = dict(slug="", name="Head First Services LLC", suite="Mobile app development studio.", support_email="support@headfirstservices.com")
     out = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Legal and support — HeadFirst Services</title>
-<meta name="description" content="Privacy policies, terms, support, and account deletion for every HeadFirst Services app.">
+<title>Legal and support — Head First Services LLC</title>
+<meta name="description" content="Privacy policies, terms, support, and account deletion for every Head First Services LLC app.">
 <link rel="canonical" href="https://headfirstservices.com/legal/">
 <link rel="stylesheet" href="/assets/css/style.css">
 </head>
@@ -1178,7 +1178,7 @@ def build_hub():
   <div class="container">
     <a class="brand-mark" href="/">
       <span class="mono">HF</span>
-      HeadFirst Services
+      Head First Services LLC
     </a>
     <div class="nav-links">
       <a href="/#products">Apps</a>
@@ -1189,7 +1189,7 @@ def build_hub():
 
 <section class="hero">
   <div class="container">
-    <a class="back-link" href="/">← HeadFirst Services</a>
+    <a class="back-link" href="/">← Head First Services LLC</a>
     <span class="eyebrow">Legal and support</span>
     <h1>Privacy, terms, and support by app</h1>
   </div>
@@ -1204,7 +1204,7 @@ def build_hub():
 <footer class="site-footer">
   <div class="container">
     <div class="footer-bottom">
-      <span>&copy; 2026 HeadFirst Services. All rights reserved.</span>
+      <span>&copy; 2026 Head First Services LLC. All rights reserved.</span>
       <span>support@headfirstservices.com</span>
     </div>
   </div>
