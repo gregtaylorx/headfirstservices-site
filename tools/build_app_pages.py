@@ -419,7 +419,7 @@ consequences of relying on information in the app.</p>""",
 
 # ---------------- ZoneLink ----------------
 APPS.append(dict(
-    privacy_updated="November 30, 2026", privacy_age_signal=AGE_ZL,
+    privacy_updated="December 20, 2026", privacy_age_signal=AGE_ZL,
     privacy_collect_extra='\n<p><strong>Sign-in protection (restore key, Android).</strong> When ZoneLink opens on an Android phone with no signed-in account, it checks whether a restore key (passkey) from your previous phone can sign you back in. For that check we briefly store a one-way, salted hash of your IP address with the sign-in request, and use it only to limit repeated attempts from the same network. The hash can\'t be turned back into your IP address, isn\'t linked to your account, and is deleted automatically within 10 minutes. Legal basis: our legitimate interest in keeping accounts secure (GDPR Art. 6(1)(f)).</p>',
     slug="zonelink", name="ZoneLink", tagline_lc="a visual, sleep-aware time-zone planner",
     suite="Part of the Outbound Suite by HeadFirst Services.", released=True,
