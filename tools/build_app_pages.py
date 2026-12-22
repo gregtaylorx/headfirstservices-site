@@ -593,7 +593,7 @@ against your statements before relying on them.</p>""",
 
 # ---------------- ChewPaca (no account) ----------------
 APPS.append(dict(
-    slug="chewpaca", name="ChewPaca", tagline_lc="an app that helps children learn to chew with their mouths closed",
+    slug="chewpaca", name="ChewPaca", desc_name="ChewPaca, the mouth-closed chewing app for kids", tagline_lc="an app that helps children learn to chew with their mouths closed",
     suite="An app for families by Head First Services LLC.", released=True, no_account=True,
     support_email="ChewPaca@HeadFirstServices.com",
     privacy_updated="December 20, 2026",
@@ -1093,6 +1093,7 @@ def build():
     written = []
     for a in APPS:
         s, n = a['slug'], a['name']
+        nd = a.get('desc_name', n)
         upd = f'<p class="legal-updated">Last updated: {UPDATED}</p>'
         pupd = f'<p class="legal-updated">Last updated: {a.get("privacy_updated", UPDATED)}</p>'
         # Privacy
@@ -1101,18 +1102,18 @@ def build():
         else:
             pbody = privacy_account_app(a)
         written.append(write(f"{s}/privacy/index.html", page(a, "privacy", f"{n} Privacy Policy", "Privacy",
-                       f"{n} Privacy Policy", None, pupd + pbody, f"How {n} handles your information.")))
+                       f"{n} Privacy Policy", None, pupd + pbody, f"How {nd}{',' if nd != n else ''} handles your information.")))
         # Terms
         if a.get('no_account'):
             tbody = CHEWPACA_TERMS_HEAD + shared_terms_tail(dict(a, terms_termination="You may stop using ChewPaca at any time by uninstalling it, which erases all of its data from your phone."), survive="7, 9, 10, 11, and 12")
         else:
             tbody = terms_account_app(a)
         written.append(write(f"{s}/terms/index.html", page(a, "terms", f"{n} Terms of Service", "Terms",
-                       f"{n} Terms of Service", None, upd + tbody, f"Terms of Service for {n}.")))
+                       f"{n} Terms of Service", None, upd + tbody, f"Terms of Service for {nd}.")))
         # Support
         sbody = chewpaca_support_body(a) if s == 'chewpaca' else support_body(a)
         written.append(write(f"{s}/support/index.html", page(a, "support", f"{n} Support", "Support",
-                       f"{n} support", f"Help with {n}, and how to reach us.", sbody, f"Get help with {n}.")))
+                       f"{n} support", f"Help with {nd}, and how to reach us.", sbody, f"Get help with {nd}.")))
         # Delete account
         dtitle = "Your ChewPaca data" if a.get('no_account') else f"Delete your {n} account"
         written.append(write(f"{s}/delete-account/index.html", page(a, "delete-account", f"{dtitle} — {n}",
@@ -1128,7 +1129,7 @@ def build():
         if sections and not a.get('own_faq'):
             written.append(write(f"{s}/faq/index.html", page(a, "faq", f"{n} FAQ", "FAQ", f"{n} frequently asked questions",
                            None, faq_html(sections) + f'\n<p style="margin-top:32px;">Still stuck? <a href="/{s}/support/">Contact support</a>.</p>',
-                           f"Answers to common questions about {n}.", jsonld=faq_jsonld(sections))))
+                           f"Answers to common questions about {nd}.", jsonld=faq_jsonld(sections))))
         elif not sections and not a.get('own_faq'):
             written.append(write(f"{s}/faq/index.html", page(a, "faq", f"{n} FAQ", "FAQ", f"{n} FAQ", None,
                            f'<p>{n} is in development and is coming to both the App Store and Google Play. Answers to common questions will appear here at launch.</p>\n<p>Questions now? <a href="/{s}/support/">Contact us</a>.</p>',
